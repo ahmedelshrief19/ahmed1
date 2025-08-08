@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="svg.min.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-LN+7fdVzj6u52u30Kp6M/trliBMCMKTyK833zpbD+pXdCLuTusPj697FH4R/5mcr" crossorigin="anonymous">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <title>ahmed elshrief - CV</title>
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            font-family: Arial, sans-serif;
+        }
+        
+        body {
+            display: grid;
+            grid-template-columns: repeat(12, 1fr);
+            gap: 20px;
+            padding: 20px;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+        
+        header {
+            grid-column: 1 / -1;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 20px 0;
+            border-bottom: 1px solid #ddd;
+        }
+        
+        .name {
+            margin-left: 0px;
+            font-size: 3vw;
+            font-weight: bold;
+        }
+        
+        img {
+            border: 4px solid black;
+            border-radius: 20px 0;
+            filter: grayscale(25%);
+        }
+        
+        img {
+            transition: 0.3S ease-in-out;
+        }
+        
+        img:hover {
+            transform: scale(1.1);
+            border-color: darkblue;
+            filter: none;
+        }
+        
+        nav {
+            display: flex;
+            gap: 20px;
+        }
+        
+        nav a {
+            text-decoration: none;
+            color: #333;
+        }
+        
+        nav a {
+            transition: 0.3s ease-in-out;
+        }
+        
+        nav a:hover {
+            transform: scale(1.3);
+            transform: rotate(10deg);
+        }
+        
+        .hero {
+            grid-column: 1 / -1;
+            display: grid;
+            grid-template-columns: repeat(12, 1fr);
+            gap: 20px;
+            margin: 20px 0;
+        }
+        
+        .hero-text {
+            grid-column: span 8;
+        }
+        
+        .services {
+            grid-column: 1 / -1;
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 20px;
+            margin-bottom: 20px;
+        }
+        
+        .service {
+            background-color: #f9f9f9;
+            padding: 20px;
+            border: 10px solid white;
+            border-radius: 70px;
+        }
+        
+        .service {
+            transition: 0.3S ease-in-out;
+        }
+        
+        .service:hover {
+            transform: scale(1.2);
+            background-color: #333;
+            color: #f9f9f9;
+        }
+        
+        .blog {
+            grid-column: span 8;
+            border: 10px solid white;
+            border-radius: 10px;
+        }
+        
+        .skills {
+            grid-column: span 4;
+        }
+        
+        .about {
+            grid-column: 1 / -1;
+            margin-top: 20px;
+        }
+        
+        footer {
+            grid-column: 1 / -1;
+            text-align: center;
+            padding: 20px;
+            border-top: 1px solid #ddd;
+            margin-top: 20px;
+        }
+        
+        footer a {
+            font-family: 'Times New Roman', Times, serif;
+            border: 1px solid white;
+            border-radius: 10px;
+            padding: 3px;
+            text-decoration: none;
+            color: black;
+            justify-content: center;
+            margin-top: 7px;
+        }
+        
+        footer a {
+            transition: 0.3s ease-in-out;
+        }
+        
+        footer a:hover {
+            background-color: #333;
+            transform: scale(1.2);
+            color: #ddd;
+        }
+        
+        #ref0:hover {
+            background-color: steelblue;
+        }
+        
+        #ref1:hover {
+            background-color: none;
+            background-image: radial-gradient( rgb(117, 6, 168), rgb(192, 7, 177));
+        }
+        
+        #ref2:hover {
+            background-color: none;
+            background-image: radial-gradient( rgb(84, 233, 15), rgb(4, 165, 31));
+        }
+        
+        #ref3:hover {
+            background-color: none;
+            background-image: radial-gradient( rgb(42, 32, 185), rgb(9, 129, 209));
+        }
+        
+        #gmail {
+            font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif, 'Arial Narrow', Arial, sans-serif;
+            margin-top: 3px;
+            border: 3px solid white;
+            border-radius: 10px;
+            margin-left: 75px;
+            font-size: small;
+            padding: 3px;
+        }
+        
+        @media (max-width: 768px) {
+            .hero-text,
+            .hero-image {
+                grid-column: 1 / -1;
+            }
+            .services {
+                grid-template-columns: 1fr;
+            }
+            .blog,
+            .skills {
+                grid-column: 1 / -1;
+            }
+            .name {
+                font-size: 5vw;
+            }
+            .initials {
+                font-size: 4vw;
+            }
+            .nav {
+                flex-direction: column;
+                gap: 10px;
+            }
+        }
+        
+        .auto-style1 {
+            grid-column: 1 / -1;
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+
+
+        <div class="name">
+            <image id="img">
+                <source media="(max-width: 768px)" srcset="small-image.jpg">
+                <img src="ahmed1.png" alt="ahmed elshrief" height="64" width="64">
+            </image>
+            <span lang="ar-sa">ahmed elshrief</span>
+            <div class="spinner-grow" role="status">
+                <span class="visually-hidden">Loading...</span>
+            </div>
+            <h6 id="gmail"> ahmadelshrief53@gmail.com</h6>
+        </div>
+        <nav>
+            <a href="#"><i class="fa-solid fa-house"></i> HOME</a>
+
+
+        </nav>
+    </header>
+
+    <section class="hero">
+        <div class="hero-text">
+            <h1>Driven by curiosity, powered by tech.</h1>
+
+            <p>Driven by curiosity, powered by tech. As a student of Computer Science & AI, I blend creativity and logic to assist others—whether in technical tasks, problem-solving, or administrative support. I believe in getting things done efficiently
+                and making an impact, one task at a time.</p>
+        </div>
+    </section>
+
+    <section class="services">
+        <div class="service">
+            <h3>🔧 Tech Support & Website Management</h3>
+            <p>I can assist in updating, debugging, and managing websites, especially for small businesses or student-led projects</p>
+        </div>
+        <div class="service">
+            <h3>📝 Editing & Copywriting</h3>
+            <p>I’m good at crafting clear, error-free writing—whether academic papers or online content.</p>
+        </div>
+        <div class="service">
+            <h3>👥 Meeting Coordination</h3>
+            <p>Capable of organizing online or on-site meetings using digital tools, preparing agendas, and documenting outcomes.</p>
+        </div>
+    </section>
+
+    <section class="blog">
+        <h2>From My Blog</h2>
+        <div class="blog-stats">
+            <span>27</span> Delivery
+            <span>12</span> Comments
+        </div>
+        <p>Exploring how students can apply AI in meaningful ways, from optimizing study schedules to building smart applications. I'm passionate about sharing what I learn and engaging with others about the future of technology.</p>
+    </section>
+
+    <section class="skills">
+        <h2>My Skills</h2>
+        <h3>Technical & Programming Skills</h3>
+        <p> Confident in writing clean and efficient code using Python, C++, C, R, SQL, HTML, CSS, and JavaScript. Artificial Intelligence & Data Analysis: Solid foundation in AI, machine learning, NLP, and data modeling—ready to apply academic knowledge
+            in real-world applications.
+        </p>
+        <h3>Soft Skills</h3>
+        <p>
+            Strong communication, adaptability, time management, and a great team player. Office & IT Tools: Proficient in Microsoft Office (Word, PowerPoint, Excel) and IT systems..</p>
+    </section>
+
+    <section class="about">
+        <h2>About Me</h2>
+        <p>I'm Ahmed Mohamed Hassan, a 20-year-old student from Aswan currently pursuing a degree in Computer Science and Artificial Intelligence at Sphinx University in Assiut. Now in my third academic year, I’ve gained solid knowledge across various fields
+            including AI, Machine Learning, NLP, Networks, Discrete Mathematics, Calculus, Databases, IT, Data Structures and Algorithms, and Simulation Modeling. I'm proficient in several programming languages such as Python, HTML, CSS, JavaScript, R,
+            SQL, C, and C++. I also have strong experience with Microsoft Office tools and am passionate about using technology to solve problems and build intelligent systems.
+        </p>
+    </section>
+
+    <footer>
+        ahmed elshrief © 2025 on Digital Features | Privacy Policy
+        <div class="ref">
+            <a href="https://www.facebook.com/share/1GNs7rHjxD/" id="ref0"><i class="fab fa-facebook"></i> facebook</a>
+            <a href="https://www.instagram.com/elshrief19?igsh=MXVtN2FjOTBia3N6ZA==" id="ref1"><i class="fa-brands fa-square-instagram"></i> instgram</a>
+            <a href="https://wa.me/qr/JZWUNMBZIHD5A1" id="ref2"><i class="fa-brands fa-square-whatsapp"></i> whatsup</a>
+            <a href="https://www.linkedin.com/in/ahmad-elshrief-5960972a5?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app" id="ref3"><i class="fa-brands fa-linkedin"></i> linkedin</a>
+        </div>
+    </footer>
+    <script>
+        alert("صلي علي محمد")
+
+        let value = scrollBy;
+        let section1 = document.getElementsByClassName("hero");
+        let section2 = document.getElementsByClassName("service");
+        let section3 = document.getElementsByClassName("blog");
+        let section4 = document.getElementsByClassName("skills");
+        let section5 = document.getElementsByClassName("about");
+        let section6 = document.getElementsByClassName("name");
+        section1.style.top = value * 1.5 + 'px';
+        section2.style.top = value * 1.5 + 'px';
+        section3.style.top = value * 1.5 + 'px';
+        section4.style.top = value * 1.5 + 'px';
+        section5.style.top = value + 'px';
+        section6.style.top = value * 0 + 'px';
+    </script>
+</body>
+
+
+</html>
